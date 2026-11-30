@@ -5,9 +5,11 @@
 
 ---
 ## Repository Structure
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bebelistheo/Seeing-Signals/blob/main/Seeing_Signals_Public.ipynb)
+
 * `Seeing_Signals_english.ipynb`: Complete Google Colab Notebook (PyTorch & HuggingFace Transformers/PEFT implementation).
 * `Seeing_Signals_Report_EN.pdf`: Technical Report in English.
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bebelistheo/Seeing-Signals/blob/main/Seeing_Signals_Public.ipynb)
+
 
 ## Abstract
 
