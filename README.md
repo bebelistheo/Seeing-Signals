@@ -4,6 +4,9 @@
 **Department:** Department of Electrical and Computer Engineering, Telecommunications Division, Aristotle University of Thessaloniki (AUTh)
 
 ---
+## Repository Structure
+* `Seeing_Signals_english.ipynb`: Complete Google Colab Notebook (PyTorch & HuggingFace Transformers/PEFT implementation).
+* `Seeing_Signals_Report_EN.pdf`: Technical Report in English.
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bebelistheo/Seeing-Signals/blob/main/Seeing_Signals_Public.ipynb)
 
 ## Abstract
@@ -48,7 +51,5 @@ Comparative accuracy evaluation between the baseline (Standard, $r=16$) and the 
 
 ---
 
-## Repository Structure
-* `Seeing_Signals_english.ipynb`: Complete Google Colab Notebook (PyTorch & HuggingFace Transformers/PEFT implementation).
-* `Seeing_Signals_Report_EN.pdf`: Technical Report in English.
+
 
